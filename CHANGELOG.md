@@ -52,6 +52,8 @@
 
 ### Fixes
 
+- Use a patched minimatch release for the optional Frida runtime in npm and plugin packages. [Advisory](https://github.com/advisories/GHSA-c859-jr93-m5j4).
+
 - Release the pending Rizin frame waiter and its timeout if cancellation listener registration fails. [#19688](https://github.com/morluto/rea/issues/19688).
 
 - Describe rejected MCP arguments against the tool's input contract when the compact schema omits nested rules.
