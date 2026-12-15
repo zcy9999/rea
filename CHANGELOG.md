@@ -52,8 +52,6 @@
 
 ### Fixes
 
-- Use a patched minimatch release for the optional Frida runtime in npm and plugin packages. [Advisory](https://github.com/advisories/GHSA-c859-jr93-m5j4).
-
 - Release the pending Rizin frame waiter and its timeout if cancellation listener registration fails. [#19688](https://github.com/morluto/rea/issues/19688).
 
 - Describe rejected MCP arguments against the tool's input contract when the compact schema omits nested rules.
@@ -397,6 +395,8 @@
 - Report oversized JavaScript package wildcard substitutions as unavailable before allocation, preserving the selected target and source evidence. [#18589](https://github.com/morluto/rea/issues/18589).
 
 - Update ws to patched 8.23.2 and refresh Knip and development minimatch dependencies. [#16907](https://github.com/morluto/rea/pull/16907).
+
+- Use a patched minimatch release for the optional Frida runtime in npm and plugin packages. [Advisory](https://github.com/advisories/GHSA-c859-jr93-m5j4).
 
 - Update Release Please's CSS selector parser to a version that fixes [GHSA-4x64-245j-54h4](https://github.com/advisories/GHSA-4x64-245j-54h4).
 
